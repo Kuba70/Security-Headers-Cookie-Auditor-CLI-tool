@@ -1,0 +1,11 @@
+# PyCharm Settings
+.idea/
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
